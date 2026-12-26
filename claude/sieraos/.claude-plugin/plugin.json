@@ -1,0 +1,18 @@
+{
+  "name": "sieraos",
+  "displayName": "sieraOS",
+  "version": "0.1.0",
+  "description": "Use sieraOS from your own assistant: the connection, and a short guide for each set-up job.",
+  "author": {
+    "name": "Five Bucks Ventures",
+    "url": "https://fivebucksventures.com"
+  },
+  "homepage": "https://www.sieraos.com",
+  "documentationUrl": "https://www.sieraos.com",
+  "supportUrl": "https://www.sieraos.com/contact",
+  "privacyPolicyUrl": "https://www.sieraos.com/privacy",
+  "termsOfServiceUrl": "https://www.sieraos.com/terms",
+  "license": "proprietary",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

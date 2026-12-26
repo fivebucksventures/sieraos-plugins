@@ -1,0 +1,14 @@
+{
+  "name": "sieraos",
+  "description": "Use sieraOS from your own assistant: the connection, and a short guide for each set-up job.",
+  "owner": {
+    "name": "Five Bucks Ventures"
+  },
+  "plugins": [
+    {
+      "name": "sieraos",
+      "source": "./claude/sieraos",
+      "description": "Use sieraOS from your own assistant: the connection, and a short guide for each set-up job."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sieraos": {
+      "type": "http",
+      "url": "https://mcp.sieraos.com"
+    }
+  }
+}

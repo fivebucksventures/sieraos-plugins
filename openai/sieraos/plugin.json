@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sieraos",
+  "version": "0.1.0",
+  "description": "Use sieraOS from your own assistant: the connection, and a short guide for each set-up job.",
+  "author": {
+    "name": "Five Bucks Ventures",
+    "url": "https://fivebucksventures.com"
+  },
+  "homepage": "https://www.sieraos.com",
+  "license": "proprietary",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "interface": {
+        "displayName": "sieraOS",
+        "shortDescription": "Your sieraOS back office",
+        "longDescription": "Set up your sieraOS account and bring your old records in from a conversation. Your assistant shows you what it prepares. A proposal changes nothing until you press it in sieraOS, and an import from the chat asks for your yes first.",
+        "developerName": "Five Bucks Ventures",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://www.sieraos.com",
+        "supportURL": "https://www.sieraos.com/contact",
+        "privacyPolicyURL": "https://www.sieraos.com/privacy",
+        "termsOfServiceURL": "https://www.sieraos.com/terms",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
