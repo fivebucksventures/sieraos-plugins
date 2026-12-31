@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sieraos",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Use sieraOS from your own assistant: the connection, and a short guide for each set-up job.",
   "author": {
     "name": "Five Bucks Ventures",
